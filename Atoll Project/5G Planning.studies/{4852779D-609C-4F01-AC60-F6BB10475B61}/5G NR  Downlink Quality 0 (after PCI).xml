@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XG5GNRStudy>
+ <Techno>4G/5G</Techno>
+ <Name>5G NR: Downlink Quality 0 (after PCI)</Name>
+ <Display>
+  <minZoom>500</minZoom>
+  <maxZoom>20000000</maxZoom>
+  <visible>No</visible>
+  <Type>ByIntervals</Type>
+  <FieldSelector>80000000</FieldSelector>
+  <FieldDesc>
+   <FieldId>80000000</FieldId>
+   <FieldTitle>PDSCH C/(I+N) Level (DL) (dB)</FieldTitle>
+  </FieldDesc>
+  <Opacity>50</Opacity>
+  <Items>
+   <Item>
+    <Min>35</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=35</Legend>
+    <MainColor>255 0 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>34</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=34</Legend>
+    <MainColor>254 18 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>33</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=33</Legend>
+    <MainColor>254 36 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>32</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=32</Legend>
+    <MainColor>254 54 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>31</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=31</Legend>
+    <MainColor>254 73 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>30</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=30</Legend>
+    <MainColor>254 91 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>29</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=29</Legend>
+    <MainColor>254 115 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>28</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=28</Legend>
+    <MainColor>254 133 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>27</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=27</Legend>
+    <MainColor>254 151 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>26</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=26</Legend>
+    <MainColor>254 169 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>25</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=25</Legend>
+    <MainColor>254 187 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>24</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=24</Legend>
+    <MainColor>254 206 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>23</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=23</Legend>
+    <MainColor>254 224 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>22</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=22</Legend>
+    <MainColor>254 242 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>21</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=21</Legend>
+    <MainColor>254 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>20</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=20</Legend>
+    <MainColor>236 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>19</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=19</Legend>
+    <MainColor>218 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>18</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=18</Legend>
+    <MainColor>194 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>17</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=17</Legend>
+    <MainColor>175 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>16</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=16</Legend>
+    <MainColor>157 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>15</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=15</Legend>
+    <MainColor>139 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>14</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=14</Legend>
+    <MainColor>121 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>13</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=13</Legend>
+    <MainColor>103 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>12</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=12</Legend>
+    <MainColor>85 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>11</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=11</Legend>
+    <MainColor>67 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>10</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=10</Legend>
+    <MainColor>48 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>9</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=9</Legend>
+    <MainColor>30 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>8</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=8</Legend>
+    <MainColor>12 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>7</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=7</Legend>
+    <MainColor>0 254 12</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>6</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=6</Legend>
+    <MainColor>0 254 30</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>5</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=5</Legend>
+    <MainColor>0 254 48</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>4</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=4</Legend>
+    <MainColor>0 254 67</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>3</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=3</Legend>
+    <MainColor>0 254 85</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>2</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=2</Legend>
+    <MainColor>0 254 103</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>1</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=1</Legend>
+    <MainColor>0 254 121</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>0</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=0</Legend>
+    <MainColor>0 254 139</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-1</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-1</Legend>
+    <MainColor>0 254 157</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-2</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-2</Legend>
+    <MainColor>0 254 175</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-3</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-3</Legend>
+    <MainColor>0 254 194</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-4</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-4</Legend>
+    <MainColor>0 254 218</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-5</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-5</Legend>
+    <MainColor>0 254 236</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-6</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-6</Legend>
+    <MainColor>0 254 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-7</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-7</Legend>
+    <MainColor>0 242 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-8</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-8</Legend>
+    <MainColor>0 224 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-9</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-9</Legend>
+    <MainColor>0 206 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-10</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-10</Legend>
+    <MainColor>0 187 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-11</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-11</Legend>
+    <MainColor>0 169 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-12</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-12</Legend>
+    <MainColor>0 151 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-13</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-13</Legend>
+    <MainColor>0 133 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-14</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-14</Legend>
+    <MainColor>0 115 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-15</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-15</Legend>
+    <MainColor>0 91 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-16</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-16</Legend>
+    <MainColor>0 73 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-17</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-17</Legend>
+    <MainColor>0 54 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-18</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-18</Legend>
+    <MainColor>0 36 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-19</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-19</Legend>
+    <MainColor>0 18 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>-20</Min>
+    <Legend>PDSCH C/(I+N) Level (DL) (dB) &gt;=-20</Legend>
+    <MainColor>0 0 255</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+  </Items>
+  <DataTips>
+   <Item>c0000000</Item>
+   <FieldDesc>
+    <FieldId>c0000000</FieldId>
+    <FieldTitle>Prediction name</FieldTitle>
+   </FieldDesc>
+   <Item>c0000001</Item>
+   <FieldDesc>
+    <FieldId>c0000001</FieldId>
+    <FieldTitle>Legend</FieldTitle>
+   </FieldDesc>
+  </DataTips>
+ </Display>
+ <AddToLegend>1</AddToLegend>
+ <CurrentVersion>34</CurrentVersion>
+ <Resolution>5</Resolution>
+ <GUID>{4852779D-609C-4F01-AC60-F6BB10475B61}</GUID>
+ <LockedStudy>1</LockedStudy>
+ <ComputeHisto>1</ComputeHisto>
+ <HistoPerTx>0</HistoPerTx>
+ <HistoLabel></HistoLabel>
+ <Network>5G</Network>
+ <MDTs>
+  <UseMdt>0</UseMdt>
+  <TuningType>0</TuningType>
+  <PostProcessing>0</PostProcessing>
+  <MinCount>4</MinCount>
+  <FillHoleOption>0</FillHoleOption>
+  <DistanceMax>200</DistanceMax>
+  <MdtItems></MdtItems>
+ </MDTs>
+ <Conditions>
+  <Type>1</Type>
+  <Terminal>5G Smartphone</Terminal>
+  <Mobility>50 km/h</Mobility>
+  <Service>Broadband</Service>
+  <Layer>-1</Layer>
+  <Channel>-1</Channel>
+  <Server>1</Server>
+  <Reliability>0.75</Reliability>
+  <ReliabilityType>0</ReliabilityType>
+  <Indoor>0</Indoor>
+  <WithShadowing>0</WithShadowing>
+  <TXsClustering>0</TXsClustering>
+  <BestServerCalcType>266</BestServerCalcType>
+  <WithOverlapMargin>0</WithOverlapMargin>
+  <OverlapMargin>0</OverlapMargin>
+  <Simulation>(Cells table)</Simulation>
+ </Conditions>
+</XG5GNRStudy>

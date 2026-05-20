@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XG5GNRStudy>
+ <Techno>4G/5G</Techno>
+ <Name>5G NR: Downlink Service Areas 0 (after PCI)</Name>
+ <Display>
+  <minZoom>500</minZoom>
+  <maxZoom>20000000</maxZoom>
+  <visible>No</visible>
+  <Type>ByIntervals</Type>
+  <FieldSelector>80000009</FieldSelector>
+  <FieldDesc>
+   <FieldId>80000009</FieldId>
+   <FieldTitle>Modulation (DL)</FieldTitle>
+  </FieldDesc>
+  <Opacity>50</Opacity>
+  <Items>
+   <Item>
+    <Min>5</Min>
+    <Value>256QAM</Value>
+    <Legend>256QAM</Legend>
+    <MainColor>255 0 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>4</Min>
+    <Value>64QAM</Value>
+    <Legend>64QAM</Legend>
+    <MainColor>169 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>3</Min>
+    <Value>16QAM</Value>
+    <Legend>16QAM</Legend>
+    <MainColor>0 254 169</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>2</Min>
+    <Value>QPSK</Value>
+    <Legend>QPSK</Legend>
+    <MainColor>0 0 255</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+  </Items>
+  <DataTips>
+   <Item>c0000000</Item>
+   <FieldDesc>
+    <FieldId>c0000000</FieldId>
+    <FieldTitle>Prediction name</FieldTitle>
+   </FieldDesc>
+   <Item>c0000001</Item>
+   <FieldDesc>
+    <FieldId>c0000001</FieldId>
+    <FieldTitle>Legend</FieldTitle>
+   </FieldDesc>
+  </DataTips>
+ </Display>
+ <AddToLegend>1</AddToLegend>
+ <CurrentVersion>34</CurrentVersion>
+ <Resolution>5</Resolution>
+ <GUID>{9B468F58-392A-4277-BD80-CA7CA22ECC66}</GUID>
+ <LockedStudy>1</LockedStudy>
+ <ComputeHisto>1</ComputeHisto>
+ <HistoPerTx>0</HistoPerTx>
+ <HistoLabel></HistoLabel>
+ <Network>5G</Network>
+ <MDTs>
+  <UseMdt>0</UseMdt>
+  <TuningType>0</TuningType>
+  <PostProcessing>0</PostProcessing>
+  <MinCount>4</MinCount>
+  <FillHoleOption>0</FillHoleOption>
+  <DistanceMax>200</DistanceMax>
+  <MdtItems></MdtItems>
+ </MDTs>
+ <Conditions>
+  <Type>2</Type>
+  <Terminal>5G Smartphone</Terminal>
+  <Mobility>50 km/h</Mobility>
+  <Service>Broadband</Service>
+  <Layer>-1</Layer>
+  <Channel>-1</Channel>
+  <Server>1</Server>
+  <Reliability>0.75</Reliability>
+  <ReliabilityType>0</ReliabilityType>
+  <Indoor>0</Indoor>
+  <WithShadowing>0</WithShadowing>
+  <TXsClustering>0</TXsClustering>
+  <BestServerCalcType>266</BestServerCalcType>
+  <WithOverlapMargin>0</WithOverlapMargin>
+  <OverlapMargin>0</OverlapMargin>
+  <Simulation>(Cells table)</Simulation>
+ </Conditions>
+</XG5GNRStudy>

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XG5GNRStudy>
+ <Techno>4G/5G</Techno>
+ <Name>5G NR: Downlink Capacity 0 beamformer 128 beam</Name>
+ <Display>
+  <minZoom>500</minZoom>
+  <maxZoom>20000000</maxZoom>
+  <visible>No</visible>
+  <Type>ByIntervals</Type>
+  <FieldSelector>8000000a</FieldSelector>
+  <FieldDesc>
+   <FieldId>8000000a</FieldId>
+   <FieldTitle>Peak RLC Channel Throughput (DL) (kbps)</FieldTitle>
+  </FieldDesc>
+  <Opacity>50</Opacity>
+  <Items>
+   <Item>
+    <Min>950000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=950,000</Legend>
+    <MainColor>255 0 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>900000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=900,000</Legend>
+    <MainColor>254 54 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>850000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=850,000</Legend>
+    <MainColor>254 109 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>800000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=800,000</Legend>
+    <MainColor>254 163 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>750000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=750,000</Legend>
+    <MainColor>254 218 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>700000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=700,000</Legend>
+    <MainColor>242 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>650000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=650,000</Legend>
+    <MainColor>187 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>600000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=600,000</Legend>
+    <MainColor>133 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>550000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=550,000</Legend>
+    <MainColor>79 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>500000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=500,000</Legend>
+    <MainColor>24 254 0</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>450000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=450,000</Legend>
+    <MainColor>0 254 24</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>400000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=400,000</Legend>
+    <MainColor>0 254 79</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>350000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=350,000</Legend>
+    <MainColor>0 254 133</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>300000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=300,000</Legend>
+    <MainColor>0 254 187</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>250000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=250,000</Legend>
+    <MainColor>0 254 242</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>200000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=200,000</Legend>
+    <MainColor>0 218 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>150000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=150,000</Legend>
+    <MainColor>0 163 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>100000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=100,000</Legend>
+    <MainColor>0 109 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>50000</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=50,000</Legend>
+    <MainColor>0 54 254</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+   <Item>
+    <Min>0</Min>
+    <Legend>Peak RLC Channel Throughput (DL) (kbps) &gt;=0</Legend>
+    <MainColor>0 0 255</MainColor>
+    <SecondaryColor>0 0 0</SecondaryColor>
+    <LineStyle>5</LineStyle>
+    <LineWidth>15</LineWidth>
+    <FillStyle>1</FillStyle>
+   </Item>
+  </Items>
+  <DataTips>
+   <Item>c0000000</Item>
+   <FieldDesc>
+    <FieldId>c0000000</FieldId>
+    <FieldTitle>Prediction name</FieldTitle>
+   </FieldDesc>
+   <Item>c0000001</Item>
+   <FieldDesc>
+    <FieldId>c0000001</FieldId>
+    <FieldTitle>Legend</FieldTitle>
+   </FieldDesc>
+  </DataTips>
+ </Display>
+ <AddToLegend>1</AddToLegend>
+ <CurrentVersion>34</CurrentVersion>
+ <Resolution>5</Resolution>
+ <GUID>{98EDBCDE-8165-433B-98A7-7EF18716A1E2}</GUID>
+ <LockedStudy>1</LockedStudy>
+ <ComputeHisto>1</ComputeHisto>
+ <HistoPerTx>0</HistoPerTx>
+ <HistoLabel></HistoLabel>
+ <Network>5G</Network>
+ <MDTs>
+  <UseMdt>0</UseMdt>
+  <TuningType>0</TuningType>
+  <PostProcessing>0</PostProcessing>
+  <MinCount>4</MinCount>
+  <FillHoleOption>0</FillHoleOption>
+  <DistanceMax>200</DistanceMax>
+  <MdtItems></MdtItems>
+ </MDTs>
+ <Conditions>
+  <Type>8</Type>
+  <Terminal>5G Smartphone</Terminal>
+  <Mobility>50 km/h</Mobility>
+  <Service>Broadband</Service>
+  <Layer>-1</Layer>
+  <Channel>-1</Channel>
+  <Server>31</Server>
+  <Reliability>0.75</Reliability>
+  <ReliabilityType>0</ReliabilityType>
+  <Indoor>0</Indoor>
+  <WithShadowing>0</WithShadowing>
+  <TXsClustering>0</TXsClustering>
+  <BestServerCalcType>266</BestServerCalcType>
+  <WithOverlapMargin>0</WithOverlapMargin>
+  <OverlapMargin>0</OverlapMargin>
+  <Simulation>(Cells table)</Simulation>
+ </Conditions>
+</XG5GNRStudy>

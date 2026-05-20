@@ -1,0 +1,14 @@
+ulxmap 326802.500000
+ulymap 3324622.500000
+xdim 5.000000
+ydim 5.000000
+ncols 174
+nrows 159
+nbits 32
+nbands 1
+byteorder I
+layout bsq
+bandrowbytes 696
+totalrowbytes 696
+skipbytes 0
+datatype R32

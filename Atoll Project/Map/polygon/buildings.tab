@@ -1,0 +1,10 @@
+!table
+!version 300
+!charset WindowsCyrillic
+
+Definition Table
+  Type NATIVE Charset "WindowsCyrillic"
+  Fields 3
+    Polygon_ID Char (20) ;
+    Polygon_Type Char (20) ;
+    AGL Float ;
